@@ -536,7 +536,7 @@
       <div class="skills">
         <div class="skill-col">
           <h3>Data engineering</h3>
-          <ul><li>Databricks</li><li>Apache Spark and PySpark</li><li>Spark SQL</li><li>Delta Lake</li><li>Delta Live Tables</li><li>Auto Loader</li><li>Unity Catalog</li><li>Fivetran HVR</li><li>Microsoft Fabric (Lakehouse, Warehouse)</li></ul>
+          <ul><li>Databricks</li><li>Apache Spark and PySpark</li><li>Spark SQL</li><li>Delta Lake</li><li>Delta Live Tables</li><li>Auto Loader</li><li>Unity Catalog</li><li>Fivetran HVR</li><li>Microsoft Fabric (Lakehouse, Warehouse, Real-Time Intelligence)</li></ul>
         </div>
         <div class="skill-col">
           <h3>Cloud and orchestration</h3>
@@ -562,7 +562,7 @@
   <section class="slide layer gold" id="projects" data-layer="gold" data-label="Gold layer" tabindex="-1" aria-label="Projects">
     <div class="wrap">
       <h2 class="h2">Gold: results you can measure</h2>
-      <p class="lede">Figures from my roles and projects, then the seven projects behind them.</p>
+      <p class="lede">Figures from my roles and projects, then the projects behind them.</p>
 
       <div class="dash" id="dash">
         <div class="dash-head"><span>results_dashboard</span><span>Last refreshed <time id="refreshed"></time></span></div>
@@ -620,6 +620,20 @@
       <h3 class="sub-h">The projects</h3>
       <div class="projects">
 
+          <article class="project">
+          <div class="platform">Microsoft Fabric</div>
+          <div>
+            <h3>GridPulse: Real-Time Electricity Pipeline</h3>
+            <p class="desc">A real-time pipeline on live Australian electricity market data, with price and demand for five regions every five minutes. I planted 20 faults to test it: all 10 that corrupt a value were quarantined with the rule they broke, and raw rows reconcile exactly to clean plus quarantine.</p>
+            <dl class="io">
+              <div><dt>In</dt><dd>AEMO dispatch files, streamed by a Python producer with optional fault injection</dd></div>
+              <div><dt>Out</dt><dd>A six-tile Real-Time Dashboard and a price alert log</dd></div>
+            </dl>
+            <div class="stack"><span>Eventstream</span><span>Eventhouse</span><span>KQL</span><span>Python</span><span>Real-Time Dashboard</span><span>Data quality and quarantine</span></div>
+          </div>
+          <a class="go" href="https://github.com/Aashima-91/fabric-gridpulse-rti" aria-label="GridPulse on GitHub">View on GitHub</a>
+        </article>
+        
         <article class="project">
           <div class="platform">Microsoft Fabric</div>
           <div>
