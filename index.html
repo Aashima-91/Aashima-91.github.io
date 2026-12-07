@@ -625,6 +625,11 @@
           <div>
             <h3>GridPulse: Real-Time Electricity Pipeline</h3>
             <p class="desc">A real-time pipeline on live Australian electricity market data, with price and demand for five regions every five minutes. I planted 20 faults to test it: all 10 that corrupt a value were quarantined with the rule they broke, and raw rows reconcile exactly to clean plus quarantine.</p>
+            <div class="project-image">
+              <a href="https://github.com/Aashima-91/fabric-gridpulse-rti" target="_blank">
+                <img src="images/gridpulse-dashboard.png" alt="GridPulse Dashboard">
+              </a>
+            </div>
             <dl class="io">
               <div><dt>In</dt><dd>AEMO dispatch files, streamed by a Python producer with optional fault injection</dd></div>
               <div><dt>Out</dt><dd>A six-tile Real-Time Dashboard and a price alert log</dd></div>
