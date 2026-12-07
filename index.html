@@ -289,6 +289,7 @@
   .platform { font-family: var(--display); font-weight: 800; font-size: 1.6rem; color: var(--gold-accent); line-height: 1; }
   .project h3 { font-size: clamp(2rem, 4vw, 2.9rem); }
   .project .desc { margin-top: 0.8rem; max-width: 40rem; }
+  .project-image { margin-top: 1rem; width: 100%; max-width: 40rem; }
   .io { margin: 1.1rem 0 0; display: grid; gap: 0.35rem; font-size: 0.95rem; max-width: 40rem; }
   .io div { display: grid; grid-template-columns: 3.2rem 1fr; gap: 0.5rem; }
   .io dt { font-weight: 600; color: var(--gold-accent); }
@@ -626,12 +627,19 @@
             <h3>GridPulse: Real-Time Electricity Pipeline</h3>
             <p class="desc">A real-time pipeline on live Australian electricity market data, with price and demand for five regions every five minutes. I planted 20 faults to test it: all 10 that corrupt a value were quarantined with the rule they broke, and raw rows reconcile exactly to clean plus quarantine.</p>
             <div class="project-image">
-              <a href="https://github.com/Aashima-91/fabric-gridpulse-rti" target="_blank">
-                <img 
-                  src="https://raw.githubusercontent.com/Aashima-91/fabric-gridpulse-rti/main/docs/dashboard_full.png" 
-                  alt="GridPulse Dashboard">
-                </>
-              </a>
+              <img
+                src="https://raw.githubusercontent.com/Aashima-91/fabric-gridpulse-rti/main/docs/dashboard_full.png"
+                alt="GridPulse Dashboard"
+              />
+
+              <p style="margin-top:0.5rem;font-size:0.9rem;">
+                <a
+                  href="https://raw.githubusercontent.com/Aashima-91/fabric-gridpulse-rti/main/docs/dashboard_full.png"
+                  target="_blank"
+                >
+                View dashboard screenshot
+                </a>
+              </p>
             </div>
             <dl class="io">
               <div><dt>In</dt><dd>AEMO dispatch files, streamed by a Python producer with optional fault injection</dd></div>
